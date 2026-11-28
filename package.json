@@ -1,0 +1,9 @@
+{
+  "name": "job-search-kit",
+  "private": true,
+  "type": "module",
+  "description": "Job applications with Claude Code and Notion",
+  "dependencies": {
+    "docx": "9.7.1"
+  }
+}

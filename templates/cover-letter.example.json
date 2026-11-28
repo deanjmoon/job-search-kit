@@ -1,0 +1,16 @@
+{
+  "type": "letter",
+  "fileName": "Alex Example - Cover Letter - Acme Security Sales Development Representative",
+  "name": "Alex Example",
+  "contact": ["Sydney NSW | 0400 000 000 | alex@example.com", "linkedin.com/in/alex-example"],
+  "date": "28 November 2026",
+  "recipient": ["Hiring Manager", "Acme Security", "Sydney NSW"],
+  "salutation": "Dear Hiring Manager,",
+  "paragraphs": [
+    "Thank you for taking the time to review my application for the Sales Development Representative role at Acme Security.",
+    "Why this role, in your own words.",
+    "Two or three proof points with numbers.",
+    "I'd welcome a conversation. Thank you again for your time."
+  ],
+  "signoff": ["Kind regards,", "Alex Example"]
+}

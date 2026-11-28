@@ -1,0 +1,30 @@
+{
+  "type": "cv",
+  "fileName": "Alex Example - CV - Acme Security Sales Development Representative",
+  "name": "Alex Example",
+  "headline": "Sales Development Representative | Master of Cybersecurity (February 2027)",
+  "contact": [
+    "Sydney NSW | 0400 000 000 | alex@example.com",
+    "linkedin.com/in/alex-example"
+  ],
+  "sections": [
+    { "heading": "Professional Summary", "paragraphs": [
+      "First paragraph: who you are and the seat you want, using the ad's job title.",
+      "Second paragraph: the proof - years in customer-facing work, numbers, languages."
+    ]},
+    { "heading": "Core Skills", "bullets": [
+      "Customer service: 100+ customer interactions a shift",
+      "Cybersecurity: threat detection, SIEM, incident response"
+    ]},
+    { "heading": "Professional Experience", "entries": [
+      { "title": "Retail Assistant", "org": "Example Grocer", "place": "Sydney NSW", "dates": "Feb 2023 - Present",
+        "bullets": ["Lead with the number or outcome that matters most for this role."] }
+    ]},
+    { "heading": "Education", "entries": [
+      { "title": "Master of Cybersecurity", "org": "Example University", "place": "Sydney", "dates": "Dec 2024 - Feb 2027 (expected)" }
+    ]},
+    { "heading": "Certifications", "entries": [
+      { "title": "Google Cybersecurity Certificate", "org": "Coursera", "place": "Online", "dates": "Aug 2024" }
+    ]}
+  ]
+}
