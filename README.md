@@ -2,7 +2,7 @@
 
 Save jobs in Notion. Open a Claude Code session on this repo and say "Apply for the next job in my To Apply list". Claude maps your fit, writes a tailored CV and cover letter, checks them, and keeps your Notion tracker up to date. Tell it how you like things and it remembers.
 
-**Setup guide:** https://deanjmoon.com/docs/2026-11-28-job-search-kit-guide-62ydca/index.html
+**Setup guide:** https://deanjmoon.com/job-search-kit
 
 ## Keep this repo private
 
